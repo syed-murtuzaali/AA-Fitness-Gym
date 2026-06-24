@@ -1,0 +1,1147 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  font-family: "Roboto", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #0095ff 0%, #0267af 100%);
+}
+
+/* Toast Notifications Custom Styling */
+.Toastify__toast {
+  border-radius: 12px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3) !important;
+  font-family: "Poppins", sans-serif !important;
+  font-weight: 500 !important;
+}
+
+.Toastify__toast--success {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+}
+
+.Toastify__toast--error {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+}
+
+.Toastify__toast--warning {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+}
+
+.Toastify__toast--info {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+}
+
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  font-size: 1.6rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 20px 7rem;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+header:hover {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+header p {
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 3px;
+  font-weight: 700;
+  word-spacing: 5px;
+  color: whitesmoke;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+header p:hover {
+  color: #0095ff;
+  transform: scale(1.05);
+  letter-spacing: 4px;
+}
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  background: url(/img3.jpg) rgba(0, 0, 0, 0.75);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  padding: 150px 0 70px 0;
+  padding-left: 7rem;
+  animation: fadeIn 1s ease-in;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.hero .content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.hero .content .title {
+  color: whitesmoke;
+  font-size: 4rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+}
+.hero .content .title h1 {
+  animation: slideInLeft 0.8s ease-out;
+  animation-fill-mode: both;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+.hero .content .title h1:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.hero .content .title h1:nth-child(2) {
+  animation-delay: 0.4s;
+  color: #0095ff;
+}
+.hero .content .title h1:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.hero .content .title h1:hover {
+  transform: scale(1.05) translateX(10px);
+  color: #0095ff;
+}
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.hero .content .sub-title p {
+  font-weight: 400;
+  color: whitesmoke;
+  font-size: 1.8rem;
+  line-height: 45px;
+  font-family: "Inter", sans-serif;
+  animation: fadeInUp 1s ease-out;
+  animation-fill-mode: both;
+  transition: all 0.3s ease;
+}
+.hero .content .sub-title p:first-child {
+  animation-delay: 0.8s;
+}
+.hero .content .sub-title p:last-child {
+  color: #0095ff;
+  animation-delay: 1s;
+  font-weight: 600;
+}
+.hero .content .sub-title p:hover {
+  transform: translateX(10px);
+  color: #0095ff;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero .content .buttons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.hero .content .buttons button {
+  padding: 15px 35px;
+  font-size: 1.2rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: #0095ff;
+  border: 2px solid #0095ff;
+  background: rgba(0, 149, 255, 0.1);
+  backdrop-filter: blur(5px);
+  border-radius: 50px;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 1s ease-out;
+  animation-delay: 1.2s;
+  animation-fill-mode: both;
+}
+.hero .content .buttons button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: #0095ff;
+  transition: width 0.6s, height 0.6s, top 0.6s, left 0.6s;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+.hero .content .buttons button:hover::before {
+  width: 300px;
+  height: 300px;
+}
+.hero .content .buttons button:hover {
+  cursor: pointer;
+  color: whitesmoke;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 149, 255, 0.4);
+  border-color: #0095ff;
+}
+@media (max-width: 1050px) {
+  .hero {
+    padding-left: 2.5rem;
+  }
+  header {
+    padding: 20px 2.5rem;
+  }
+  .hero .content .title {
+    font-size: 2.75rem;
+  }
+  .hero .content .sub-title p {
+    font-size: 1.3rem;
+    line-height: normal;
+    margin-bottom: 5px;
+  }
+}
+@media (max-width: 880px) {
+  .hero {
+    background-position: center;
+  }
+  .hero .content .title {
+    font-size: 2.45rem;
+  }
+  .hero .content .sub-title p {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 600px) {
+  .hero {
+    background-position: bottom;
+  }
+  .hero .content .title {
+    font-size: 2.2rem;
+  }
+  .hero .content .sub-title p {
+    font-size: 1rem;
+  }
+  .hero .content .buttons button {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 467px) {
+  .hero {
+    padding-left: 1rem;
+  }
+  header {
+    padding: 15px 1rem;
+  }
+  header p {
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+  }
+  .hero .content .buttons {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+}
+
+.workout_session {
+  min-height: 100vh;
+  display: flex;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 100px 0 50px 0;
+  gap: 75px;
+  background: linear-gradient(to bottom, #ffffff 0%, #f8f9fa 100%);
+}
+.workout_session .wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: visible;
+}
+.workout_session .wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+.workout_session .wrapper img:hover {
+  transform: scale(1.03) translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0, 149, 255, 0.3);
+}
+.workout_session .wrapper h1 {
+  font-size: 2.2rem;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.workout_session .wrapper h1::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #0095ff, #764ba2);
+  transition: width 0.4s ease;
+}
+.workout_session .wrapper h1:hover::after {
+  width: 100%;
+}
+.workout_session .wrapper h1:hover {
+  color: #0095ff;
+  text-shadow: 0 0 10px rgba(0, 149, 255, 0.3);
+}
+.workout_session .wrapper p {
+  font-size: 1.4rem;
+  color: gray;
+  font-family: "Inter", sans-serif;
+  line-height: 1.8;
+  transition: all 0.3s ease;
+}
+.workout_session .wrapper p:hover {
+  color: #111;
+}
+.workout_session .wrapper .bootcamps {
+  font-size: 1.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  overflow: visible;
+}
+.workout_session .wrapper .bootcamps div {
+  border: 2px solid #e2e8f0;
+  border-radius: 15px;
+  padding: 25px 20px;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  position: relative;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+.workout_session .wrapper .bootcamps div::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(0, 149, 255, 0.1), transparent);
+  transition: left 0.5s ease;
+  pointer-events: none;
+}
+.workout_session .wrapper .bootcamps div:hover::before {
+  left: 100%;
+}
+.workout_session .wrapper .bootcamps div:hover {
+  background: linear-gradient(135deg, #111 0%, #1a1a1a 100%);
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 149, 255, 0.3);
+  border-color: #0095ff;
+}
+.workout_session .wrapper .bootcamps div h4 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #111;
+  transition: all 0.3s ease;
+  line-height: 1.5;
+}
+.workout_session .wrapper .bootcamps div p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+  transition: all 0.3s ease;
+}
+.workout_session .wrapper .bootcamps div:hover h4 {
+  color: #0095ff;
+}
+.workout_session .wrapper .bootcamps div:hover p {
+  color: whitesmoke;
+}
+@media (max-width: 1520px) {
+  .workout_session {
+    min-width: 100%;
+    padding: 50px 20px 50px 20px;
+    gap: 25px;
+  }
+}
+@media (max-width: 1200px) {
+  .workout_session {
+    flex-direction: column;
+  }
+  .workout_session .wrapper h1 {
+    font-size: 1.8rem;
+  }
+  .workout_session .wrapper p {
+    font-size: 1.1rem;
+  }
+  .workout_session .wrapper .bootcamps div h4 {
+    font-size: 1.1rem;
+  }
+  .workout_session .wrapper .bootcamps div p {
+    font-size: 0.95rem;
+  }
+}
+
+.gallery {
+  background: linear-gradient(180deg, #111 0%, #1a1a1a 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 100px 0 50px 0;
+  position: relative;
+}
+.gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #0095ff, transparent);
+}
+.gallery h1 {
+  color: #0095ff;
+  font-size: 2.2rem;
+  margin: 0 auto;
+  letter-spacing: 3px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+  transition: all 0.3s ease;
+}
+.gallery h1:hover {
+  text-shadow: 0 0 20px rgba(0, 149, 255, 0.5);
+  letter-spacing: 5px;
+}
+.gallery .images {
+  display: flex;
+  gap: 15px;
+  max-width: 1500px;
+  min-width: 1500px;
+  margin: 0 auto;
+}
+.gallery .images div {
+  flex: 1;
+}
+.gallery .images img {
+  width: 100%;
+  height: auto;
+  transition: all 0.5s ease;
+  border-radius: 10px;
+  filter: grayscale(20%);
+}
+.gallery .images div {
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+.gallery .images div::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(0, 149, 255, 0.3), rgba(118, 75, 162, 0.3));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.gallery .images div:hover::after {
+  opacity: 1;
+}
+.gallery .images div:hover img {
+  transform: scale(1.15) rotate(2deg);
+  filter: grayscale(0%);
+}
+@media (max-width: 1520px) {
+  .gallery {
+    padding: 50px 20px 50px 20px;
+  }
+  .gallery .images {
+    min-width: 100%;
+    gap: 25px;
+  }
+}
+@media (max-width: 1200px) {
+  .gallery h1 {
+    font-size: 1.6rem;
+  }
+}
+
+.pricing {
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  padding: 100px 0 50px 0;
+}
+.pricing h1 {
+  font-size: 2.2rem;
+  margin: 0 auto;
+  letter-spacing: 3px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+  transition: all 0.3s ease;
+  color: #0095ff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+.pricing h1:hover {
+  letter-spacing: 5px;
+  color: #0267af;
+}
+.pricing .wrapper {
+  display: flex;
+  gap: 30px;
+  max-width: 1500px;
+  min-width: 1500px;
+  margin: 0 auto;
+  padding: 30px 0;
+  overflow: visible;
+}
+.pricing .wrapper .card {
+  flex: 1;
+  position: relative;
+  height: 700px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  cursor: pointer;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+.pricing .wrapper .card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 60px rgba(0, 149, 255, 0.4);
+}
+.pricing .wrapper .card img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+.pricing .wrapper .card .title {
+  z-index: 1;
+  position: relative;
+  height: 250px;
+  color: #fff;
+  overflow-y: hidden;
+  padding: 30px;
+}
+.pricing .wrapper .card .title h1 {
+  font-size: 2rem;
+  color: #0095ff;
+  position: relative;
+  z-index: 5;
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  line-height: 1.2;
+  overflow: hidden;
+}
+.pricing .wrapper .card .title h3 {
+  font-size: 1.8rem;
+  position: relative;
+  z-index: 5;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  line-height: 1.2;
+  overflow: hidden;
+}
+.pricing .wrapper .card .title p {
+  font-size: 18px;
+  position: relative;
+  z-index: 5;
+  margin-top: 5px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+.pricing .wrapper .card .title::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.pricing .wrapper .card .title::after {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 100%;
+  bottom: -11px;
+  background: whitesmoke;
+  transform: skew(0, -2deg);
+  left: 0;
+}
+.pricing .wrapper .card .description {
+  background: whitesmoke;
+  position: relative;
+  z-index: 1;
+  flex: 3;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 30px;
+  gap: 20px;
+}
+.pricing .wrapper .card .description p {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.pricing .wrapper .card .description p:hover {
+  color: #0095ff;
+}
+.pricing .wrapper .card .description p svg {
+  color: #0095ff;
+  min-width: 20px;
+  transition: all 0.3s ease;
+}
+.pricing .wrapper .card .description p:hover svg {
+  transform: scale(1.2);
+}
+.pricing .wrapper .card .description a {
+  background: linear-gradient(135deg, #0095ff 0%, #0267af 100%);
+  color: #fff;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  padding: 15px 35px;
+  border: none;
+  text-decoration: none;
+  width: fit-content;
+  border-radius: 50px;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 15px rgba(0, 149, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+.pricing .wrapper .card .description a::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: width 0.6s, height 0.6s, top 0.6s, left 0.6s;
+  transform: translate(-50%, -50%);
+}
+.pricing .wrapper .card .description a:hover::before {
+  width: 300px;
+  height: 300px;
+}
+.pricing .wrapper .card .description a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 149, 255, 0.5);
+}
+.pricing .wrapper .card:nth-child(2):before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+.pricing .wrapper .card:nth-child(2) .description {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+  flex: 3;
+  height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 30px;
+  gap: 20px;
+  color: #fff;
+  padding-top: 20px;
+}
+.pricing .wrapper .card:nth-child(2) .title {
+  z-index: 1;
+  position: relative;
+  height: 220px;
+  color: #fff;
+  overflow-y: hidden;
+}
+.pricing .wrapper .card:nth-child(2) .title::after,
+.pricing .wrapper .card:nth-child(2) .title::before {
+  display: none;
+}
+@media (max-width: 1520px) {
+  .pricing {
+    padding: 50px 20px 50px 20px;
+  }
+  .pricing .wrapper {
+    min-width: 100%;
+    gap: 25px;
+  }
+}
+@media (max-width: 1222px) {
+  .pricing .wrapper .card .title {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pricing .wrapper .card .title h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    overflow: hidden;
+    letter-spacing: 1px;
+  }
+  .pricing .wrapper .card .title h3 {
+    font-size: 1.5rem;
+    overflow: hidden;
+  }
+  .pricing .wrapper .card .title p {
+    overflow: hidden;
+    font-size: 16px;
+  }
+  .pricing .wrapper .card:nth-child(2) .title {
+    height: 250.67px;
+  }
+  .pricing .wrapper .card:nth-child(2) .description {
+    height: 386px;
+  }
+}
+@media (max-width: 1200px) {
+  .pricing h1 {
+    font-size: 1.6rem;
+  }
+}
+@media (max-width: 900px) {
+  .pricing .wrapper .card:nth-child(2) .description,
+  .pricing .wrapper .card .description {
+    padding: 10px;
+  }
+}
+@media (max-width: 840px) {
+  .pricing .wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+  .pricing .wrapper .card {
+    width: 650px;
+  }
+}
+@media (max-width: 690px) {
+  .pricing .wrapper .card {
+    width: 100%;
+  }
+}
+
+.contact {
+  min-height: 800px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  position: relative;
+}
+.contact::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url(/contact.jpg) center/cover no-repeat;
+  opacity: 0.15;
+  z-index: 0;
+}
+.contact form {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  width: 100%;
+  max-width: 600px;
+  padding: 50px 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+  font-family: "Inter", sans-serif;
+}
+.contact form h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2d3748;
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.contact form div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact form div label {
+  font-weight: 600;
+  font-size: 15px;
+  color: #4a5568;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: "Poppins", sans-serif;
+}
+.contact form div input {
+  font-size: 16px;
+  padding: 14px 18px;
+  border: 2px solid #e2e8f0;
+  background: #f7fafc;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-family: "Inter", sans-serif;
+  color: #2d3748;
+}
+.contact form div input:focus {
+  outline: none;
+  border-color: #667eea;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  transform: translateY(-2px);
+}
+.contact form div input::placeholder {
+  color: #a0aec0;
+}
+.contact form button {
+  border: none;
+  color: #ffffff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 16px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+  margin-top: 10px;
+}
+.contact form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+}
+.contact form button:active {
+  transform: translateY(-1px);
+}
+.contact form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+@media (max-width: 1160px) {
+  .contact {
+    padding: 60px 20px;
+  }
+}
+@media (max-width: 600px) {
+  .contact form {
+    padding: 40px 30px;
+  }
+  .contact form h1 {
+    font-size: 2rem;
+  }
+  .contact form div label {
+    font-size: 13px;
+  }
+  .contact form div input {
+    font-size: 15px;
+    padding: 12px 15px;
+  }
+  .contact form button {
+    font-size: 16px;
+    padding: 14px 25px;
+  }
+}
+footer {
+  padding: 30px;
+  background: linear-gradient(135deg, #111 0%, #1a1a1a 100%);
+  text-align: center;
+  font-size: 18px;
+  color: #0095ff;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+  position: relative;
+  transition: all 0.3s ease;
+  border-top: 2px solid #0095ff;
+}
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #0095ff, transparent);
+}
+footer:hover {
+  background: linear-gradient(135deg, #1a1a1a 0%, #111 100%);
+  color: #fff;
+  text-shadow: 0 0 10px rgba(0, 149, 255, 0.5);
+  letter-spacing: 2px;
+}
+
+.bmi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  padding: 100px 20px 80px 20px;
+  background: linear-gradient(135deg, #0095ff 0%, #0267af 100%);
+  position: relative;
+  overflow: visible;
+}
+.bmi::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url(/pattern.png) repeat;
+  opacity: 0.05;
+  pointer-events: none;
+}
+.bmi h1 {
+  font-size: 2.5rem;
+  margin: 0 auto;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+.bmi h1:hover {
+  letter-spacing: 6px;
+  text-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+}
+.bmi .container {
+  display: flex;
+  gap: 60px;
+  min-width: 1500px;
+  max-width: 1500px;
+  color: whitesmoke;
+  position: relative;
+  z-index: 1;
+}
+.bmi .container .wrapper {
+  flex: 1;
+}
+.bmi .container .wrapper:last-child {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+.bmi .container .wrapper:last-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+.bmi .container .wrapper:last-child:hover img {
+  transform: scale(1.05);
+}
+.bmi .container .wrapper form {
+  min-height: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 45px;
+  background: rgba(17, 17, 17, 0.7);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  border: 2px solid rgba(0, 149, 255, 0.3);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+.bmi .container .wrapper form:hover {
+  box-shadow: 0 30px 60px rgba(0, 149, 255, 0.3);
+  border-color: rgba(0, 149, 255, 0.5);
+}
+.bmi .container .wrapper form div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: 500;
+}
+.bmi .container .wrapper form div label {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 13px;
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+.bmi .container .wrapper form div input,
+.bmi .container .wrapper form div select {
+  padding: 18px 22px;
+  font-size: 17px;
+  border: 2px solid rgba(0, 149, 255, 0.4);
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.bmi .container .wrapper form div input:hover,
+.bmi .container .wrapper form div select:hover {
+  border-color: rgba(0, 149, 255, 0.6);
+  background: rgba(0, 0, 0, 0.4);
+  box-shadow: 0 5px 15px rgba(0, 149, 255, 0.2);
+}
+.bmi .container .wrapper form div option {
+  color: #111;
+  background: #fff;
+}
+.bmi .container .wrapper form div input:focus,
+.bmi .container .wrapper form div select:focus {
+  outline: none;
+  border-color: #0095ff;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 0 4px rgba(0, 149, 255, 0.3), 0 8px 20px rgba(0, 149, 255, 0.4);
+}
+.bmi .container .wrapper form div input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+.bmi .container .wrapper form button {
+  border: none;
+  padding: 20px 70px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #0095ff 0%, #0267af 100%);
+  border-radius: 50px;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 149, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+.bmi .container .wrapper form button:hover {
+  background: linear-gradient(135deg, #0267af 0%, #0095ff 100%);
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0, 149, 255, 0.6);
+}
+.bmi .container .wrapper form button:active {
+  transform: translateY(-2px);
+}
+@media (max-width: 1520px) {
+  .bmi {
+    padding: 100px 20px 50px 20px;
+  }
+  .bmi .container {
+    min-width: 100%;
+  }
+}
+@media (max-width: 735px) {
+  .bmi .container {
+    flex-direction: column-reverse;
+    gap: 1px;
+  }
+}
